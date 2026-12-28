@@ -57,7 +57,9 @@ Cuff, trim, stripe, belt, collar, hem, boot top: every edge round a limb is a fl
 - **The limb comes towards us:** we look into its end. Dark inside and back edge, then the hand, then the front edge, which curves back to the elbow.
 - **It goes away from us:** closed, the edge curves towards the hand and covers the wrist.
 - Our eye is at the height of the face: rings below it curve down, rings above it curve up.
-- A cuff is at most 1.6 times as wide as the wrist in it.
+- **A hand stands free in its cuff.** The wrist is the narrowest place, about .55 of the fist, and it must be seen, with the dark inside of the cuff beside it. A hand that leaves the cuff at its full width looks melted into the sleeve. The cuff is at most 1.6 to 1.8 wrists wide.
+- **The hand continues the forearm.** More than 20 degrees between them needs a reason (leaning on it, a grip, a wave).
+- **Sizes against the head** (skull to chin = 1, measure every time): open hand .70 to .75 long, fist .33 to .36 wide and .40 high, wrist .19 to .21, end of the sleeve .30.
 
 ## 5. Wrapped cloth
 Scarf, belt, sash, bandage, collar, wrap dress, kimono.

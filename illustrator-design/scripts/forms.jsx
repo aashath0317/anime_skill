@@ -91,6 +91,7 @@ var FORM = (function () {
         // --- folds: each one starts at a held or pinched place and thins out towards the next one
         function fold(p, w0, mode) { R.folds.push({ p: p, w: w0, mode: mode || "start" }); }
         function wedge(L, h, side) { var i, M = [], n = L.length, t, g; for (i = 0; i < n; i++) M.push(L[i]); for (i = n - 2; i > 0; i--) { t = i / (n - 1); g = unit(sub(L[Math.min(n - 1, i + 1)], L[i - 1])); M.push(add(L[i], [g[1] * side, -g[0] * side], w * h * 4 * t * (1 - t))); } M[0] = corner(M[0]); M[n - 1] = corner(M[n - 1]); return M; }
+        function tame(a, b, h, L) { var t, i, e, x; for (t = 1; t > 0.3; t -= 0.1) { e = arch(a, mix(a, b, t), h, 4); x = false; for (i = 0; i < L.length; i++) if (cross(e.slice(1), L[i])) x = true; if (!x) break; } return t < 0.55 ? null : arch(a, mix(a, b, t < 1 ? t * 0.86 : 1), h, 4); } // folds never cross; one that has no room is left out
         var sU = in1[0] * d1[1] - in1[1] * d1[0] > 0 ? 1 : -1;
         if (leg && bend < 14) { fold(arch(V(1.18, in2, 1.0), V(1.12, in2, 0.35), 0.08, 3), 0.5); }
         else if (bend < 14) { fold(arch(K2, U(0.99, out1, 0.25), 0.16 * sU), 0.6); fold(arch(add(K1, d1, -w * 0.1), U(0.9, in1, 0.25), 0.05), 0.5); }
@@ -98,8 +99,8 @@ var FORM = (function () {
             if (R.stub) { fold(arch(U(0.9, out1, 0.95), U(0.78, out1, 0.1), 0.12 * -s, 3), 0.6); fold(arch(V(1, out2, 0.95), U(0.86, out1, 0.0), 0.16 * -s, 4), 0.65); }
             else if (deep > 0.3) { // the edge of the part in front runs on into the bend
                 X = add(E, in2, w * 0.74); e = [C]; for (i = 0.75; i > 0; i -= 0.25) e.push(add(add(E, d2, dot(sub(C, E), d2) * i), in2, w * (1.02 + 0.22 * Math.sin(PI * i)))); e.push(X); fold(e, 0.85, "start"); R.over = e;
-                p0 = mix(e[1], e[2], 0.6); p1 = add(p0, turn([-d2[0], -d2[1]], -0.16 * s), w * 1.42); e = arch(p0, p1, 0.18 * s, 4); fold(e, 0.7); R.shades.push({ p: wedge(e, 0.22, s), k: "fold" });
-                p0 = mix(R.over[2], R.over[3], 0.6); p1 = add(p0, turn([-d2[0], -d2[1]], 0.2 * s), w * 1.05); e = arch(p0, p1, 0.2 * s, 4); fold(e, 0.6); R.shades.push({ p: wedge(e, 0.18, -s), k: "fold" });
+                p0 = mix(e[1], e[2], 0.6); p1 = add(p0, turn([-d2[0], -d2[1]], -0.16 * s), w * 1.42); e = tame(p0, p1, 0.18 * s, [R.over]); X = e || R.over; if (e) { fold(e, 0.7); R.shades.push({ p: wedge(e, 0.22, s), k: "fold" }); }
+                p0 = mix(R.over[2], R.over[3], 0.6); p1 = add(p0, turn([-d2[0], -d2[1]], 0.2 * s), w * 1.05); e = tame(p0, p1, 0.2 * s, [R.over, X]); if (e) { fold(e, 0.6); R.shades.push({ p: wedge(e, 0.18, -s), k: "fold" }); }
             } else {
                 f = ease(bend, 24, 52); p0 = mix(K2, C, 0.4); p1 = mix(C, tipP, 0.36 + 0.26 * f); e = arch(p0, p1, 0.24 * s, 4); fold(e, 0.62 + 0.12 * f); X = arch(mix(p0, p1, 0.1), mix(p0, p1, 0.98), 0.03 * s, 3);
                 if (f > 0.4) { fold([X[1], X[2], X[3]], 0.45, "end"); R.shades.push({ p: [corner(e[0]), e[1], e[2], e[3], corner(e[4]), X[2], X[1]], k: "fold" }); }
@@ -313,10 +314,10 @@ var FORM = (function () {
     // FOOT: flat when it can stand; a high ankle lifts the heel; a straight front leg lands on its heel; the ankle bends from 12 degrees (stretched) to 118; nothing goes through the ground. toe = degrees the toes point down (+) or up (-), only if wanted. S = along the shin, B = front of the shin, T = to the toes, U = to the sole, N = across
     F.foot = function (H, K, A, face, toe) {
         var S = u3(v3(K, A)), T1 = u3(v3(H, K)), q = a3(face, S, -d3(face, S)), b = a3(T1, S, -d3(T1, S)), bend = Math.acos(Math.max(-1, Math.min(1, d3(T1, S)))) * 180 / PI, w = ease(bend, 10, 40), h = -A[1], f, t, T, U, B, i, c, s, low;
-        if (l3(q) < 0.12) w = 1; else if (l3(b) < 0.05) w = 0; q = u3(q); b = u3(b); B = u3([q[0] * (1 - w) + b[0] * w, q[1] * (1 - w) + b[1] * w, q[2] * (1 - w) + b[2] * w]);
+        if (l3(q) < 0.12) w = 1; else if (l3(b) < 0.05) w = 0; q = u3(q); b = u3(b); B = u3([q[0] * (1 - w) + b[0] * w, q[1] * (1 - w) + b[1] * w, q[2] * (1 - w) + b[2] * w]); if (h < 76 && toe === undefined && S[1] > 0.55 && !(h > 58 && d3(v3(H, A), face) > 120 && bend < 26)) return { S: S, B: B, T: u3([face[0], 0, face[2]]), U: [0, 1, 0], N: x3(u3([face[0], 0, face[2]]), [0, 1, 0]), bend: 90 }; // it stands
         f = toe !== undefined ? toe : (h > 58 && h < 100 && d3(v3(H, A), face) > 120 && bend < 26 ? -Math.min(30, (h - 54) * 2) : (h < 76 ? 0 : (h < 135 ? 60 - Math.acos(Math.min(1, h / 109.8)) * 180 / PI : 28))); f *= PI / 180;
         T = [face[0] * Math.cos(f), Math.sin(f), face[2] * Math.cos(f)]; t = Math.atan2(d3(T, B), d3(T, S)) * 180 / PI; if (t < -60) t += 360; t = Math.max(12, Math.min(118, t)); if (toe === undefined && h >= 135) t = 66; // in the air it hangs relaxed
-        for (i = 0; i < 40; i++) { c = Math.cos(t * PI / 180); s = Math.sin(t * PI / 180); T = a3([S[0] * c, S[1] * c, S[2] * c], B, s); U = a3([S[0] * s, S[1] * s, S[2] * s], B, -c); if (h < 135 && U[1] > 0.7) U = u3(a3([0, 1, 0], T, -T[1])); low = A[1] + Math.max(T[1] * 100 + U[1] * 50, T[1] * -34 + U[1] * 55, T[1] * 70 + U[1] * 55, T[1] * 92 + U[1] * 36); if (low < 5 || t <= 12) break; t -= 3; }
+        for (i = 0; i < 40; i++) { c = Math.cos(t * PI / 180); s = Math.sin(t * PI / 180); T = a3([S[0] * c, S[1] * c, S[2] * c], B, s); U = a3([S[0] * s, S[1] * s, S[2] * s], B, -c); if (h < 135 && U[1] > (h < 76 ? 0.3 : 0.7)) U = u3(a3([0, 1, 0], T, -T[1])); low = A[1] + Math.max(T[1] * 100 + U[1] * 50, T[1] * -34 + U[1] * 55, T[1] * 70 + U[1] * 55, T[1] * 92 + U[1] * 36); if (low < 5 || t <= 12) break; t -= 3; }
         return { S: S, B: B, T: T, U: U, N: x3(T, U), bend: t };
     };
     // the shoe on it. o.up = how high its shaft goes (55 = ankle to ground), o.wide = half its width at the top. Gives outline, top (the near half of its opening), line of the sole, sole (when it looks at us), folds at the ankle
