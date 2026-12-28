@@ -91,3 +91,9 @@ A closed form with three lines on it is a mitten. Draw it large, about 550 units
 **Front hand, seen from the thumb side:** thumb and index finger with the back of the hand in the light, palm and the other three fingers in shade; the thumb lies over the fingers, its line runs up into the wrist. Middle, ring and little finger step back one behind the other.
 **What trails behind:** ponytail, loose scarf end and the back edge of the coat point against the direction of the walk; the front edge of the coat opens over the front thigh, and between the legs a piece of the lining shows.
 **Trunk not in strict profile:** the chest turns a little to us while the head stays in profile, so both lapels show and the figure does not look flat.
+
+## Weight on one leg, and a waving arm
+**Nobody stands on both legs alike.** Hip over the standing leg out and up, shoulders tilted the other way, standing foot in under the head, free foot a little out, head about 5 degrees towards the higher shoulder.
+**One smooth map over the finished body** does it (hip shift about 3 % of the body height, belt tilt 5 degrees, shoulders 3), never part by part: lines, shades and clips move together. Head and scarf stay out of it.
+**Waving arm:** upper arm out and 30 degrees down, forearm up and slightly outwards, hand at eye height, palm to us, thumb towards the head. Inside of the elbow one sharp corner with two or three folds, outside round, not wider than the upper arm. The sleeve runs into the side of the body in one curve at the armpit.
+**Pose without a picture:** keep every accepted part, draw only the limb that changes, then shift the weight.
