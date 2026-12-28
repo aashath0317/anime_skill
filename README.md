@@ -5,21 +5,7 @@ Teaches Claude to draw characters and illustrations as clean, editable vectors: 
 The skill is called `illustrator-design` and lives in the folder of the same name.
 
 ## It learns causes, not poses
-Nobody can learn every pose. So the skill works a pose out from what causes it: bones that keep their length, joints that bend one way, cloth that is held, bunched up or stretched, weight and wind. A pose is a few words and numbers. A plain doll shows it in about a second, before anything is drawn.
-
-![Sixteen poses of slim, heavy and small bodies, each from a few words and numbers](docs/laws-poses.png)
-
-**Hands** are built from bones too, so every grip can be seen from every side. A held thing runs across the palm, and the thumb points along it.
-
-![Ten grips from the palm, the thumb side and the back](docs/laws-hands.png)
-
-**Cloth:** what a sleeve does when the arm folds, how a scarf goes round a neck, what wind does to a coat
-
-![Folding sleeves, wrapped scarves and coats in the wind](docs/laws-cloth.png)
-
-**Whole figures** in poses that were never drawn before, with no reference picture, in 40 to 50 lines each. Body, clothes, hands and boots come from the laws. The faces are only placeholders: they are where your own design starts.
-
-![A messenger kneels and points the way, a keeper leans into the storm with a lantern](docs/example-figure.png)
+Nobody can learn every pose. So the skill works a pose out from what causes it: bones that keep their length, joints that bend one way, cloth that is held, bunched up or stretched, weight and wind. It knows how a sleeve folds with the arm, how a scarf goes round a neck, how a coat lies over a raised thigh, how a hand closes round a handle, and what lies in front. A plain test doll shows the pose in about a second, before anything is drawn.
 
 ## How it improves
 Every picture below is drawn by Claude with code. After each correction the lesson went into the skill as a rule, so the next drawing starts from there.
