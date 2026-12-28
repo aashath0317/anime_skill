@@ -21,7 +21,7 @@ Write at the top of `drawing.jsx`: age, job or role, mood, one want. Then:
 
 **Stance:** standing from the front, arms 35 to 50 degrees away from the body, legs a little apart. Nothing may hide a joint. The nice pose comes later, from the joints.
 
-**Pictures of the figure exist or the user can make them:** read `references/body-from-pictures.md` first, the result is far better than a body drawn by hand. A new pose is a new complete drawing, never the old one with turned limbs.
+**Pictures of the figure exist or the user can make them:** read `references/body-from-pictures.md` first, the result is far better than a body drawn by hand. A new pose is a new complete drawing, never the old one with turned limbs; what it looks like is worked out with `causes.md`.
 
 ## 3. Parts
 `piece(name, {joint, parent}, function (L) {...})`, back to front. An animation finds parts by name, so keep these: `Body, Head, Neck, Upper arm L, Lower arm L, Hand ... L, Upper leg L, Lower leg L, Foot L`, the same with R. L = left **in the picture**. Everything on the head hangs on `Head`. Hair, bag, coat tail, scarf end, tail, ears: a piece each, because they swing. Coat or skirt: left half, right half, and the inside of the back behind the legs.

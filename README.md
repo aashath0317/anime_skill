@@ -4,10 +4,27 @@ Teaches Claude to draw characters and illustrations as clean, editable vectors: 
 
 The skill is called `illustrator-design` and lives in the folder of the same name.
 
+## It learns causes, not poses
+Nobody can learn every pose. So the skill works a pose out from what causes it: bones that keep their length, joints that bend one way, cloth that is held, bunched up or stretched, weight and wind. A pose is a few words and numbers. A plain doll shows it in about a second, before anything is drawn.
+
+![Sixteen poses of slim, heavy and small bodies, each from a few words and numbers](docs/laws-poses.png)
+
+**Hands** are built from bones too, so every grip can be seen from every side. A held thing runs across the palm, and the thumb points along it.
+
+![Ten grips from the palm, the thumb side and the back](docs/laws-hands.png)
+
+**Cloth:** what a sleeve does when the arm folds, how a scarf goes round a neck, what wind does to a coat
+
+![Folding sleeves, wrapped scarves and coats in the wind](docs/laws-cloth.png)
+
+**Whole figures** in poses that were never drawn before, with no reference picture, in 40 to 50 lines each. Body, clothes, hands and boots come from the laws. The faces are only placeholders: they are where your own design starts.
+
+![A messenger kneels and points the way, a keeper leans into the storm with a lantern](docs/example-figure.png)
+
 ## How it improves
 Every picture below is drawn by Claude with code. After each correction the lesson went into the skill as a rule, so the next drawing starts from there.
 
-**Whole figure:** from a stiff first try to poses with wind, fists and a bowed head
+**Whole figure:** from a stiff first try to poses with wind, fists and a bowed head. The running figure is the first one whose limbs and cloth come from the laws above.
 
 ![Whole figure, first try and now](docs/progress-figure.png)
 
@@ -34,7 +51,7 @@ The character in these pictures is only an example. She is not part of the skill
 ## What it knows
 - **Anime look:** proportions of a face from the front, three-quarter and side, hair in three parts, light, shade and line (`references/anime-look.md`)
 - **Expressions:** building blocks for eyes, brows, mouths, tears, blush and sweat that change together
-- **Hands, fists, bent arms, walking, wind in hair and coat**
+- **Any pose:** where elbows and knees go, what lies in front, which side of a hand we see, how sleeves, trousers, scarf and coat fold, wrap and fly, where a foot stands (`references/causes.md`)
 - **Drawing from a reference:** study first, then draw, instead of tracing (`references/draw-with-understanding.md`)
 - **Checking itself:** gaps, blunt tips, cut-off shapes, hidden edges; new faults become tested rules
 
@@ -53,6 +70,12 @@ Copy the folder `illustrator-design` into your skills folder:
 
 Start Claude Code again and ask, for example: "Draw me an anime character in Illustrator."
 
+To see poses at once, without Illustrator:
+```
+node illustrator-design/scripts/ai.mjs new my-figure --kind=figure
+node illustrator-design/scripts/ai.mjs draw my-figure --preview
+```
+
 ## Test
 ```
 node illustrator-design/scripts/ai.mjs selftest --quick
@@ -60,5 +83,6 @@ node illustrator-design/scripts/ai.mjs selftest --quick
 This runs without Illustrator. Without `--quick` it also draws test shapes in Illustrator, so save your open work first.
 
 ## Good to know
-- Ready-made hands (`handArt`) are not part of this copy. The simple hands (`hand`) are.
+- Ready-made hands (`handArt`) are not part of this copy. The simple hands (`hand`) and the hands built from bones (`clothHand`) are.
+- The laws draw body, clothes and hands as a base. Face, hair and everything that makes a person special are still drawn by hand.
 - The rules teach how to draw. They hold no finished character, so every design starts fresh.

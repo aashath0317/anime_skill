@@ -113,7 +113,8 @@ function paint(it, fill) {
 function num(s, whole) { var v = Number(s); if (s === "" || isNaN(v) || !isFinite(v)) throw new Error('"' + whole + '" is not a point like 120,45'); return v; }
 // "x,y x,y* ..." : smooth through every point, * makes a corner
 function points(s) {
-    var a = s.trim().split(/\s+/), r = [], k, q;
+    var r = [], k, q; if (s instanceof Array) { q = []; for (k = 0; k < s.length; k++) q.push(typeof s[k] === "string" ? s[k] : s[k][0] + "," + s[k][1] + (s[k][2] ? "*" : "")); s = q.join(" "); } // a list of points is as good as a text
+    var a = s.trim().split(/\s+/);
     for (k = 0; k < a.length; k++) { q = a[k].replace("*", "").split(","); if (q.length != 2) throw new Error('"' + a[k] + '" is not a point like 120,45'); r.push({ x: num(q[0], a[k]), y: num(q[1], a[k]), c: a[k].indexOf("*") >= 0 }); }
     return r;
 }
