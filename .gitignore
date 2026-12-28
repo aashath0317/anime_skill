@@ -4,3 +4,4 @@ __pycache__/
 *.webp
 *.ai
 .env*
+!docs/*.png

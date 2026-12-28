@@ -70,3 +70,10 @@ A closed form with three lines on it is a mitten. Draw it large, about 550 units
 **Head size belongs to the pose:** leaning forward or crouching makes the head larger against the shoulders (about a tenth); check head width against shoulder width in the picture.
 **Ear between lock and cheek, front view:** draw the whole ear, also the part behind the cheek: a round lobe whose line runs on until it disappears behind the jaw line, lobe in light, upper part in the shade of the hair. An ear shape that ends beside the cheek leaves a straight cut and a gap.
 **Every form that goes behind another one is drawn further than it is seen.** Check at 10 times the size where two forms meet: ear and cheek, neck and scarf, wrist and cuff.
+
+## A bowed, sad figure
+**Bend the finished head, do not draw a new one:** run every point of the approved three-quarter head through one smooth map. Seen a little from above the crown grows (about 1.2), the part below the eyes gets shorter (.97), the eye line tilts 13 to 15 degrees, the chin moves back towards the chest. The near eye stays the fixed point. Same face, no redrawing.
+**Gravity:** the head tilts, loose hair does not. Side locks hang straight down, the ponytail falls over the back of the neck and rests on the shoulder.
+**Feeling in the body:** shoulders low and forward, arms straight down without tension, hands open, coat closed and heavy, legs almost straight, feet close. Lids low, eyes on the ground, brows up at the inner end.
+**The scarf turns with the neck:** high at the back, low in front, all its folds run in that direction; the neck shows as a strip between ear and scarf.
+**Shade on a trim** uses the same points as the trim itself; with its own points it runs over the line.

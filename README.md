@@ -4,6 +4,33 @@ Teaches Claude to draw characters and illustrations as clean, editable vectors: 
 
 The skill is called `illustrator-design` and lives in the folder of the same name.
 
+## How it improves
+Every picture below is drawn by Claude with code. After each correction the lesson went into the skill as a rule, so the next drawing starts from there.
+
+**Whole figure:** from a stiff first try to poses with wind, fists and a bowed head
+
+![Whole figure, first try and now](docs/progress-figure.png)
+
+**Face:** calmer eyes, neat hair in three parts, and a soft chin instead of a triangle
+
+![Face, first try, in between and now](docs/progress-face.png)
+
+![Chin and ears, before and now](docs/progress-chin.png)
+
+**A hand seen from behind took six tries.** The rule that came out of it: check first on which side the thumb must be, then build the hand from far to near.
+
+![The hand from behind, six tries](docs/progress-hand.png)
+
+**Mouth from the side:** an open mouth is a real opening in the outline of the face, not a wedge on the cheek
+
+![Mouths from the side, before and now](docs/progress-side.png)
+
+**Feelings:** brows, eyes, mouth, skin and water change together
+
+![Feelings, before and now](docs/progress-feelings.png)
+
+The character in these pictures is only an example. She is not part of the skill.
+
 ## What it knows
 - **Anime look:** proportions of a face from the front, three-quarter and side, hair in three parts, light, shade and line (`references/anime-look.md`)
 - **Expressions:** building blocks for eyes, brows, mouths, tears, blush and sweat that change together
