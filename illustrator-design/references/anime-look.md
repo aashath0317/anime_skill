@@ -84,3 +84,10 @@ A closed form with three lines on it is a mitten. Draw it large, about 550 units
 **Hand on the hip, back of the hand to us:** thumb hidden behind the waist, four fingers point forward and down. The index finger lies highest, arched at its middle joint; middle and ring finger lie together; the little finger is spread away below. The coat, not the ground, must show between the fingers. Wrist bent, in the shade of the cuff.
 **Legs apart:** both feet turn outwards, knees over the feet, the coat skirt opens wider: the shirt and the trousers behind it must reach that far.
 **A confident face** may mix parts of the accepted set: eyes and brows of one expression, the mouth of another. Mix whole parts, never redraw them.
+
+## A walking step, seen from the side
+**Longest moment of the step:** front leg stretched, heel on the ground, toes up about 20 degrees; back leg on the toes, heel up, knee a little bent. Feet nearly one leg length apart, the crotch in the middle above them, head and trunk upright.
+**Arms against legs:** the near leg is in front, so the near arm swings back and the far arm forward, elbows a little bent, both sleeves as one form each.
+**Front hand, seen from the thumb side:** thumb and index finger with the back of the hand in the light, palm and the other three fingers in shade; the thumb lies over the fingers, its line runs up into the wrist. Middle, ring and little finger step back one behind the other.
+**What trails behind:** ponytail, loose scarf end and the back edge of the coat point against the direction of the walk; the front edge of the coat opens over the front thigh, and between the legs a piece of the lining shows.
+**Trunk not in strict profile:** the chest turns a little to us while the head stays in profile, so both lapels show and the figure does not look flat.
