@@ -20,11 +20,12 @@ Answer them in words at the top of the drawing. Each one has a tool that works i
 ## 2. Bodies
 - **A bone never changes its length, only its picture gets shorter** when it points at us. Shorter also means: more overlap, rounder rings, the near end a little larger.
 - **The hand decides, the elbow follows.** Put the hand where it has something to do; the elbow hangs as low as the bones allow, a little out and back. It is lifted only by work or by a feeling. An upper arm lifted sideways for no reason makes the whole arm look flipped, however good the hand is.
+- **A bent elbow is a rounded corner** where two straight sides meet. A round ball reads as a stuffed sock. Between crook and cuff a piece of forearm must be seen.
 - **Joints bend one way.** The elbow is never in front of the line from shoulder to hand, the knee never behind the line from hip to foot. A hand behind the body pushes the elbow back and up.
 - **A hand above the ear takes the shoulder with it.**
 - **Which side of the hand?** It follows from the forearm. Relaxed: thumb towards the shoulder side of the forearm, a hanging hand turned a third further inwards. So a waving hand shows its palm, thumb to the head; a hanging one from the front its back, thumb to the body; the front hand of a runner its palm or thumb side; a hand on the hip its back; a stop sign needs a wrist that is bent back.
 - **A hand is a board with four chains and a thumb.** Fingers bend only towards the palm, all three joints together (fist 82, 99, 58 degrees; relaxed 20, 27, 13, a little more with every finger towards the small one); spread fingers fan out from the wrist. Far fingers first, then the palm, then the near ones. Folds only on the inside of a bent joint, nails only where the back of a fingertip looks at us.
-- **A held thing runs across the palm and the thumb points along it.** The hand turns to the thing, the forearm turns the hand, the elbow follows. Draw what lies behind it, then the thing, then the fingers in front.
+- **A held thing runs across the palm and the thumb points along it.** The hand turns to the thing, the forearm turns the hand, the elbow follows. Draw what lies behind it, then the thing, then the fingers in front. Two hands on one handle: far hand first, its wrist disappears behind the near cuff; guard; near hand; near sleeve last.
 - **A foot is a wedge on a flat sole.** It stands flat when it can; a high ankle lifts the heel; a straight front leg lands on its heel; in the air it hangs relaxed; kneeling it lies on its toes. It never goes through the ground.
 - **A head is a ball with a jaw.** The middle line of the face and the line of the eyes lie on the ball and turn with it: the far eye gets narrow and touches the edge, the nose breaks the outline from about 50 degrees. The neck goes up behind the jaw, not under the chin.
 - **Weight:** the middle of the trunk stands above the feet, or she falls, walks, runs. On one leg: that hip goes out and up, the shoulders tilt the other way, the foot moves in under the head, the free foot out. One smooth map over the finished body does this (hip shift 3 % of the height, belt 5 degrees, shoulders 3), never part by part; head and scarf stay out of it.
@@ -71,7 +72,8 @@ Scarf, belt, sash, bandage, collar, wrap dress, kimono.
 - **Tight (belt):** no sag. The cloth above puffs over it, below it folds spread from the knot.
 - **One side over the other (coat, wrap dress):** the upper edge runs in one line from the shoulder to the tie on the other side, folds follow it, the lower side disappears under it. Whatever the opening shows (shirt, lining, trousers) must reach that far.
 - **Cloth over a tip (skirt over a knee, cape over a shoulder):** tight and light on the tip, two or three folds run from it to the next held place; between two tips it sags in a U.
-- A loose end comes out from **under** the last turn.
+- A loose end comes out from **under** the last turn. A coat comes out from under the belt, trousers fall over the boot: what falls over something is drawn after it.
+- **The body turns further:** collar, lapels and buttons move together towards the turned side, the outline of the trunk stays almost where it was.
 
 ## 6. Loose things
 Hair, scarf ends, belt ends, coat, skirt: they leave the held place in the direction of the pull and bend over to where **weight and air** push them. A runner makes his own wind against his way.

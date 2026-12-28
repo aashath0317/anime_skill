@@ -56,7 +56,12 @@ var FORM = (function () {
         // --- outside of the elbow: stretched, round, a third wider
         var e, tip = [], n0 = Math.atan2(out1[1], out1[0]), dn = Math.atan2(out1[0] * out2[1] - out1[1] * out2[0], dot(out1, out2)), f, r, a;
         for (i = 0; i <= 4; i++) { f = i / 4; r = w * (1.01 + b1 * (0.13 + 0.62 * f - 0.30 * f * f)); if (bend < 14 && i % 2) continue; a = n0 + dn * f; tip.push(add(add(E, i == 0 ? d1 : d2, (i == 0 ? -1 : 0) * w * 0.35 * (1 - b1)), [Math.cos(a), Math.sin(a)], r)); }
-        var outV = [V(1.32, out2, 1 + 0.37 * b1), V(1.5, out2, 1 + 0.24 * b1), V(1.7, out2, 1 + 0.10 * b1), V(1.88, out2, 1.0), V(2, out2, 0.96)];
+        // round a right angle: the two outsides run straight and meet in a rounded corner
+        var bony = leg ? 0 : ease(bend, 66, 92) * (1 - ease(bend, 122, 140));
+        if (bony > 0) { a = add(S, out1, w * 1.06); e = add(E, out2, w * 1.14); f = d1[0] * d2[1] - d1[1] * d2[0]; r = ((e[0] - a[0]) * d2[1] - (e[1] - a[1]) * d2[0]) / f; e = add(a, d1, r); a = add(e, d1, -w * 1.02); f = add(e, d2, Math.min(w * 1.02, l2 * 0.75)); for (i = 0; i < tip.length; i++) { r = i / (tip.length - 1); tip[i] = mix(tip[i], add(add([a[0] * (1 - r) * (1 - r), a[1] * (1 - r) * (1 - r)], e, 2 * r * (1 - r)), f, r * r), bony); }
+            e = []; for (i = 0; i < outU.length; i++) if (bony < 0.4 || dot(sub(outU[i], S), d1) < dot(sub(tip[0], S), d1) - 0.12 * w) e.push(outU[i]); outU = e; }
+        var outV = [V(1.32, out2, 1 + 0.37 * b1 - 0.25 * bony), V(1.5, out2, 1 + 0.24 * b1 - 0.15 * bony), V(1.7, out2, 1 + 0.10 * b1 - 0.03 * bony), V(1.88, out2, 1.0), V(2, out2, 0.96)];
+        if (bony > 0.4) { e = []; for (i = 0; i < outV.length; i++) if (i > outV.length - 3 || dot(sub(outV[i], E), d2) > dot(sub(tip[tip.length - 1], E), d2) + 0.12 * w) e.push(outV[i]); outV = e; }
         var inV = [V(1.0, in2, 1.0 + 0.16 * deep), V(1.2, in2, 1.06 + 0.20 * deep), V(1.45, in2, 1.05 + 0.14 * deep), V(1.7, in2, 1.0 + 0.04 * deep), V(1.88, in2, 0.97), V(2, in2, 0.95)];
         // --- inside of the elbow: too much cloth. Both halves end where they meet
         var P = [U(0.02, in1, 1.02)].concat(inU).concat([U(1.0, in1, 1.0), U(1.25, in1, 1.0)]), Q = [V(0.72, in2, 1.0)].concat(inV), x = cross(P, Q), C, K1, K2, roll;
