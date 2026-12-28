@@ -134,3 +134,4 @@ Two bodies that touch, a body bent double, things that press into flesh, a hand 
 - Two hands on one handle in a calm pose: one arm on each side of the body, the forearms do not cross.
 - Through a whole movement the same hand stays at the guard. Compare the first and the last key drawing before drawing anything between them.
 - Clothes that an arm covers in one pose are seen in another: use a chest that is drawn complete, not one with holes behind the arm.
+- A hand that looks "cut off" at the cuff is a wrist bent too far. Keep the bend between hand and forearm under about 10 degrees; if the arm does not reach, move the elbow, not the wrist. The dark inner sleeve belongs to the outline of the cuff, so nothing shows between cuff and hand.
