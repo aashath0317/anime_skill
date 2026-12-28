@@ -25,7 +25,7 @@ Answer them in words at the top of the drawing. Each one has a tool that works i
 - **A hand above the ear takes the shoulder with it.**
 - **Which side of the hand?** It follows from the forearm. Relaxed: thumb towards the shoulder side of the forearm, a hanging hand turned a third further inwards. So a waving hand shows its palm, thumb to the head; a hanging one from the front its back, thumb to the body; the front hand of a runner its palm or thumb side; a hand on the hip its back; a stop sign needs a wrist that is bent back.
 - **A hand is a board with four chains and a thumb.** Fingers bend only towards the palm, all three joints together (fist 82, 99, 58 degrees; relaxed 20, 27, 13, a little more with every finger towards the small one); spread fingers fan out from the wrist. Far fingers first, then the palm, then the near ones. Folds only on the inside of a bent joint, nails only where the back of a fingertip looks at us.
-- **A held thing runs across the palm and the thumb points along it.** The hand turns to the thing, the forearm turns the hand, the elbow follows. Draw what lies behind it, then the thing, then the fingers in front. Two hands on one handle: far hand first, its wrist disappears behind the near cuff; guard; near hand; near sleeve last.
+- **A held thing runs across the palm and the thumb points along it.** The hand turns to the thing, the forearm turns the hand, the elbow follows. Draw what lies behind it, then the thing, then the fingers in front. **Two hands on one handle:** one shows its back, the other its fingertips. Of the second the palm lies behind the handle, the fingers come round from below and lay their tips with nails on the front, the thumb comes over the top onto the first tip; dark handle shows between palm and tips. Order: end of the far cuff, far palm, handle, far fingers, far thumb, near sleeve, near cuff with the near hand in it, guard. No light between the two hands: the far wrist runs up behind the near cuff.
 - **A foot is a wedge on a flat sole.** It stands flat when it can; a high ankle lifts the heel; a straight front leg lands on its heel; in the air it hangs relaxed; kneeling it lies on its toes. It never goes through the ground.
 - **A head is a ball with a jaw.** The middle line of the face and the line of the eyes lie on the ball and turn with it: the far eye gets narrow and touches the edge, the nose breaks the outline from about 50 degrees. The neck goes up behind the jaw, not under the chin.
 - **Weight:** the middle of the trunk stands above the feet, or she falls, walks, runs. On one leg: that hip goes out and up, the shoulders tilt the other way, the foot moves in under the head, the free foot out. One smooth map over the finished body does this (hip shift 3 % of the height, belt 5 degrees, shoulders 3), never part by part; head and scarf stay out of it.
@@ -52,6 +52,8 @@ Answer them in words at the top of the drawing. Each one has a tool that works i
 - Forearm at us: short, round, look into the cuff, hand large.
 - **A trouser leg** does the same at the knee, wide at the thigh, with two small steps behind the knee; a lifted thigh sends folds from the crotch to the hip.
 - **A fold that reaches the edge makes a step there.** An outline without steps is a pipe. Folds never cross. Thick cloth: few large folds, thin cloth: many small ones.
+- **A fold is a lens with two sharp ends** that starts at a crook, a seam or the armpit; its line runs along the lower edge only. Round patches in the middle of the cloth look like stains.
+- **The seam of the armhole** runs from the top of the shoulder in front of the arm to the armpit. Without it arm and chest melt into one blob. Behind an arm that crosses the belly the back of the trunk shows, and the end of the belt is the outline of the waist.
 
 ## 4. Rings tell where a limb points
 Cuff, trim, stripe, belt, collar, hem, boot top: every edge round a limb is a flat ellipse, never a straight line.
@@ -59,6 +61,7 @@ Cuff, trim, stripe, belt, collar, hem, boot top: every edge round a limb is a fl
 - **It goes away from us:** closed, the edge curves towards the hand and covers the wrist.
 - Our eye is at the height of the face: rings below it curve down, rings above it curve up.
 - **A hand stands free in its cuff.** The wrist is the narrowest place, about .55 of the fist, and it must be seen, with the dark inside of the cuff beside it. A hand that leaves the cuff at its full width looks melted into the sleeve. The cuff is at most 1.6 to 1.8 wrists wide.
+- **A cuff hangs.** The wrist lies against its upper side, the gap is below. A dark inner sleeve between cuff and skin (a third of the wrist wide) makes the end of any arm look finished, then the cuff may be 1.9 wrists wide.
 - **The hand continues the forearm.** More than 20 degrees between them needs a reason (leaning on it, a grip, a wave).
 - **Sizes against the head** (skull to chin = 1, measure every time): open hand .70 to .75 long, fist .33 to .36 wide and .40 high, wrist .19 to .21, end of the sleeve .30.
 
@@ -82,12 +85,13 @@ Hair, scarf ends, belt ends, coat, skirt: they leave the held place in the direc
 - A coat hangs from the belt in three parts: the back behind the legs (we see its inside), the far front half over the far leg, the near half over the near leg. On a raised thigh it lies along the thigh and falls beside it. From behind the order turns round.
 - Two loose ends never fly alike: other length, other start, other curve.
 - A hem is a row of pipes: the ones towards us hang lower, the hollows between them are dark, open at the hem and pointed at the top. No two alike.
-- Where an edge turns over, the other side shows: lining, inside colour. A trim changes to the other side with it, and there both of its edges need a line.
+- Where an edge turns over, the other side shows: lining, inside colour. The front side ends at the outer edge, where the fold line meets it. A trim changes to the other side with it, and there both of its edges need a line.
 
 ## 7. Light
 One light. The side turned away gets one band of shade that ends in a point at the armpit, at the crease and at the cuff, and runs on round the outside of the elbow. Every upper edge throws a thin dark shape on what lies below. Near limbs lighter, far limbs a tone darker. Hips and trunk are shaded as one form that ends at the creases, not in patches.
 
 ## 8. Drawing with it
+**Colour and line of a form come from one list of points.** Two lists drift apart: colour spills over the line or stops before it. What goes behind something else runs on behind it, colour and line.
 **Start with `node $AI new <folder> --kind=figure`**: a whole figure in a pose, about 50 lines, every part from the laws. Change the pose first (`draw --preview` takes a second), then the clothes, the face, the hair.
 ```
 var P = FORM.pose({ look: 0, hands: { R: "wave", L: "hip" } }, { x: 1000, ground: 1900, height: 1700 }), k = P.k;   // k = one thousandth of her height
