@@ -127,3 +127,10 @@ clothOrder(P, { leg: function (s) { clothLeg(c, "Leg " + s, P.leg[s], LEGS); clo
 
 ## 9. Where knowing ends
 Two bodies that touch, a body bent double, things that press into flesh, a hand that plays an instrument: look at a real picture first. If the user has a picture of the pose, it is the judge: give its joints to the tools and compare. A difference of more than a tenth of an arm means a cause was missed: find out which one, and correct it **here**, not as a rule for that pose.
+
+## A grip belongs to one direction of the handle
+- One drawing of hands on a handle holds only for about 15 degrees around its own direction. Turned further, the wrist breaks, the thumb sits wrong and the arms begin to cross. A new direction gets its own drawing of both hands.
+- Order of work: handle and direction first, then both hands with wrists and cuffs, then the forearms from the cuffs back to the elbows, the shoulders last. Never the arm first and the hand glued to its end.
+- Two hands on one handle in a calm pose: one arm on each side of the body, the forearms do not cross.
+- Through a whole movement the same hand stays at the guard. Compare the first and the last key drawing before drawing anything between them.
+- Clothes that an arm covers in one pose are seen in another: use a chest that is drawn complete, not one with holes behind the arm.
