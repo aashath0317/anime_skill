@@ -135,3 +135,10 @@ Two bodies that touch, a body bent double, things that press into flesh, a hand 
 - Through a whole movement the same hand stays at the guard. Compare the first and the last key drawing before drawing anything between them.
 - Clothes that an arm covers in one pose are seen in another: use a chest that is drawn complete, not one with holes behind the arm.
 - A hand that looks "cut off" at the cuff is a wrist bent too far. Keep the bend between hand and forearm under about 10 degrees; if the arm does not reach, move the elbow, not the wrist. The dark inner sleeve belongs to the outline of the cuff, so nothing shows between cuff and hand.
+
+## Main drawings that belong to one movement
+- Draw them so that they can flow into each other: every part (leg, boot, coat half, sleeve, each finger) is one closed outline, and the same landmarks (waist, knee, hem corners, tips) exist in each main drawing, in the same order round the outline.
+- Order: first and last picture, then the one in the middle, then the ones between. The distance between two pictures follows the speed: short steps at the start and at the end, long ones where the movement is fastest.
+- A part is never exchanged from one picture to the next. Set both neighbouring main drawings to the joints of the moment, mix their outlines point by point, let folds and shade follow the mixed outline and come in slowly.
+- What exists in only one of them (a strand, a turned lining) grows out of its neighbour or draws back behind it. It does not appear.
+- Check by measuring: the longest way of every part per picture, and how much that way changes to the next picture. One value far above its neighbours is a jump.
