@@ -144,3 +144,9 @@ Two bodies that touch, a body bent double, things that press into flesh, a hand 
 - Check by measuring: the longest way of every part per picture, and how much that way changes to the next picture. One value far above its neighbours is a jump.
 - One cloth is one shape. The lining behind the legs is a single piece whose sides run along the edges of the coat halves, a little under them. Separate pieces that only touch in one drawing open a hole in the next.
 - Look for holes in every picture: draw the figure alone on a plain colour and search for that colour closed in by the figure. Only openings with a reason (arm and body, a loop of the scarf) may stay.
+
+## The shoulder is one piece of cloth, in every phase of a movement
+- The upper line runs from the neck over the shoulder into the arm without a stop. Coat and sleeve have the same colour there; between them lies at most a thin seam that fades at both ends.
+- A sleeve that is a closed outline of its own ends in a round cap and looks attached. Lay one piece of coat over the joint and let the outline of the sleeve run out under it. This piece ends at the scarf and at the collar.
+- Under a raised arm the coat is pulled up: the side of the body runs into the underside of the arm in one curve. Without this line the arm stands on the body like a pipe.
+- When outlines are mixed by a program, a seam can become a full outline again. Enlarge both shoulders with the arm down, half raised, raised and in the fastest part before showing the movement.
