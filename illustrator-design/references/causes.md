@@ -142,3 +142,5 @@ Two bodies that touch, a body bent double, things that press into flesh, a hand 
 - A part is never exchanged from one picture to the next. Set both neighbouring main drawings to the joints of the moment, mix their outlines point by point, let folds and shade follow the mixed outline and come in slowly.
 - What exists in only one of them (a strand, a turned lining) grows out of its neighbour or draws back behind it. It does not appear.
 - Check by measuring: the longest way of every part per picture, and how much that way changes to the next picture. One value far above its neighbours is a jump.
+- One cloth is one shape. The lining behind the legs is a single piece whose sides run along the edges of the coat halves, a little under them. Separate pieces that only touch in one drawing open a hole in the next.
+- Look for holes in every picture: draw the figure alone on a plain colour and search for that colour closed in by the figure. Only openings with a reason (arm and body, a loop of the scarf) may stay.
